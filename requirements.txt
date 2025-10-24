@@ -1,0 +1,3 @@
+# Altere de flask==2.2.5 para a versão mais recente (3.0.3 é a atual)
+flask==3.0.3 
+gunicorn==20.1.0

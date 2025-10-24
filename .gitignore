@@ -1,0 +1,14 @@
+# .gitignore
+# Virtual Environment
+.venv/
+venv/
+
+# Python compiled files
+__pycache__/
+*.pyc
+
+# IDE files (VS Code)
+.vscode/
+
+# Docker files
+.dockerignore
